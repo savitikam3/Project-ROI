@@ -2,10 +2,11 @@ Project-ROI \
 The project focuses on coming up with a strategy to improve ROI of an advertising firm. It includes data cleaning, feature engineering and EDA. Two random forest models were built: One to predict sales and other one to predict revenue. Using these models, two strategies were suggested to increase overall ROI.
 
 Key Features \
-EDA 
+i)EDA 
+
 Did univariate and multivariate analysis to learn distribution of variables and how they are related to each other. Did segmentation analysis based on campaigns, banner size and placements.
 
-ML models built \
+ii)ML models built \
 For sales \
 1)Decision Tree- R2 score (train)=1, R2 score(test)=0.96\
               <tab> RMSE(train)=0, RMSE(test)=2977.23    --- Overfitting model\
